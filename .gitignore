@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector DB
+chroma_db_skin_cancer/
+
+# NLTK data
+nltk_data/
+
+# Large files
+*.pdf
+*.jpg
+*.png
+
+# OS
+.DS_Store
+.env
